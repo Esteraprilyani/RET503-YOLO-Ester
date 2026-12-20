@@ -1,0 +1,34 @@
+Pj1 RET503 - langkah cepat (Windows PowerShell, dari folder YOLO\YOLO)
+
+1) Pastikan folder sumber dan YuNet tersedia:
+   C:\Users\GAMING\smart-locker-faceid\dataset_raw\Asra
+   C:\Users\GAMING\smart-locker-faceid\dataset_raw\Ester
+   C:\Users\GAMING\smart-locker-faceid\face_detection_yunet.onnx
+
+2) Letakkan 00_prepare_smartlocker_yolo.py di folder:
+   C:\Users\GAMING\Downloads\RET503-YOLO-Ester\YOLO\YOLO
+
+3) Jalankan:
+   python 00_prepare_smartlocker_yolo.py
+
+4) Buka dataset_yolo\cek_visual dan periksa kotak pada gambar. Buka
+   annotation_report.csv. Hanya lanjut jika semua kotak benar. Foto berstatus
+   NO_FACE/READ_ERROR harus diperiksa dan dianotasi manual atau dikeluarkan
+   dengan alasan yang dicatat. Jangan mengklaim semua 100 berhasil bila tidak.
+
+5) Pastikan modul yaml tersedia:
+   python -m pip install pyyaml
+   Jika opencv tidak menyediakan FaceDetectorYN:
+   python -m pip install --upgrade opencv-python
+
+6) Letakkan 05_split_smartlocker_stratified.py pada folder yang sama, lalu:
+   python 05_split_smartlocker_stratified.py
+
+7) Periksa dataset_v1\data.yaml dan jumlah train/val/test. Dengan 50 foto
+   per kelas dan semua deteksi valid, hasil split per kelas adalah 35/10/5.
+
+Catatan penting:
+- Ini YuNet-assisted pseudo-annotation. Verifikasi preview manual diperlukan.
+- Jangan unggah foto wajah mentah/preview yang mengidentifikasi orang ke repo publik.
+- Script training 06_latih_bandingkan.py dapat dijalankan setelah dataset_v1 siap.
+- Jangan mengarang hasil. Simpan log nyata dari training dan test.

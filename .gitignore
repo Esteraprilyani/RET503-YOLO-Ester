@@ -1,0 +1,22 @@
+# Private face dataset: keep all images and labels local; do not publish
+YOLO/YOLO/dataset_yolo/
+YOLO/YOLO/dataset_v1/
+YOLO/YOLO/coco_unduhan/
+
+# Model checkpoints / weights (re-download pretrained weights when reproducing)
+*.pt
+**/weights/
+
+# Training run directory may contain copies/previews of face images
+YOLO/YOLO/runs/
+
+# Ultralytics visual batches contain face photos; keep them local
+YOLO/YOLO/hasil_praktik/*/val_batch*.jpg
+YOLO/YOLO/hasil_praktik/*/train_batch*.jpg
+YOLO/YOLO/hasil_praktik/*/labels.jpg
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/

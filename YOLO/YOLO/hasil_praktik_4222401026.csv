@@ -1,0 +1,4 @@
+eksperimen,perubahan,pretrained,mAP50,mAP50-95,precision,recall,inferensi_ms,waktu_latih_menit,imgsz,bobot
+E1_pretrained,-,True,1.0,0.7699,0.9798,1.0,23.8,1.69,416,C:\Users\GAMING\Downloads\RET503-YOLO-Ester\YOLO\YOLO\hasil_praktik\E1_pretrained\weights\best.pt
+E2_scratch,-,False,0.0013,0.0001,0.0002,0.05,20.16,2.23,416,C:\Users\GAMING\Downloads\RET503-YOLO-Ester\YOLO\YOLO\hasil_praktik\E2_scratch\weights\best.pt
+E3_tuning,imgsz=640,True,1.0,0.8055,0.9226,0.9813,49.08,3.72,640,C:\Users\GAMING\Downloads\RET503-YOLO-Ester\YOLO\YOLO\hasil_praktik\E3_tuning\weights\best.pt
