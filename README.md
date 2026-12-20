@@ -61,10 +61,15 @@ Ketiga eksperimen menggunakan 10 epoch dan ukuran batch 4. Karena perangkat yang
 
 ### Grafik hasil pelatihan
 
-Grafik berikut dibuat dari berkas `results.csv` asli yang dihasilkan Ultralytics:
+Grafik berikut dibuat dari berkas `results.csv` asli yang dihasilkan Ultralytics. Keduanya ditampilkan langsung di halaman README agar hasil eksperimen dapat dilihat tanpa membuka berkas secara terpisah.
 
-- E1 — Pretrained: `YOLO/YOLO/hasil_praktik/E1_pretrained/results.png`
-- E3 — Tuning: `YOLO/YOLO/hasil_praktik/E3_tuning/results.png`
+**E1 — Pretrained**
+
+![Grafik hasil pelatihan E1 — Pretrained](YOLO/YOLO/hasil_praktik/E1_pretrained/results.png)
+
+**E3 — Tuning**
+
+![Grafik hasil pelatihan E3 — Tuning](YOLO/YOLO/hasil_praktik/E3_tuning/results.png)
 
 ## 4. Hasil Validasi
 
